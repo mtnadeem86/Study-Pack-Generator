@@ -56,7 +56,7 @@ st.title("📚 Study Pack Generator")
 st.caption("Planning, content, assessment, review and refinement, one stage at a time.")
 
 with st.sidebar:
-    model = st.selectbox("Model", MODELS)
+     model = MODELS[0]
     with st.form("learner"):
         topic = st.text_input("Topic", placeholder="e.g. Photosynthesis")
         level = st.selectbox("Level", ["Beginner", "Intermediate", "Advanced"])
